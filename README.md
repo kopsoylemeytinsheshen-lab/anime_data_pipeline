@@ -74,7 +74,11 @@ The goal is to analyze trends in the anime industry — popularity by genre, rel
 
 ### Looker Studio Dashboard
 
-> *Screenshot coming soon*
+#### Dashboard Overview
+<img width="1040" height="658" alt="YummyAnime dashboard overview" src="dashboard/screenshots/dashboard_overview.png" />
+
+#### Anime Detail Report
+<img width="1040" height="623" alt="YummyAnime anime detail report" src="dashboard/screenshots/dashboard_details.png" />
 
 ---
 
