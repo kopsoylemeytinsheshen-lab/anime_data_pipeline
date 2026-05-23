@@ -1,0 +1,6 @@
+#requirements
+requests 
+beautifulsoup4 
+pandas 
+numpy 
+gspread 
